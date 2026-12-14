@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="405" viewBox="0 0 1280 405">
+  <title>Before the Bang: Act while there’s time</title>
+  <desc>A sentinel signal precedes the last point to act. The widening cone is a metaphor for possible futures.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b28"/><stop offset="1" stop-color="#090e16"/></linearGradient>
+    <linearGradient id="cone" x2="1" y2="0"><stop stop-color="#4ef1d3" stop-opacity=".10"/><stop offset="1" stop-color="#4ef1d3" stop-opacity=".29"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#354c60" stroke-opacity=".35"/></pattern>
+    <clipPath id="frame"><rect width="1280" height="405" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="405" fill="url(#bg)"/>
+    <path d="M586 0H1280V405H543Z" fill="url(#grid)"/>
+    <path d="M666 219L1190 48V342Z" fill="url(#cone)"/>
+    <path d="M1190 48L666 219 1190 342" fill="none" stroke="#6af2dd" stroke-width="2.5"/>
+    <path d="M739 195V236M829 166V257M919 136V278M1009 107V299M1099 78V321M1190 48V342" stroke="#67ddcc" stroke-opacity=".34"/>
+    <path d="M666 219L1190 113M666 219L1190 169M666 219L1190 278M666 219L1190 312" stroke="#76ebd8" stroke-opacity=".28"/>
+    <path d="M611 219H1211" fill="none" stroke="#b9e2e1" stroke-opacity=".52" stroke-dasharray="6 7"/>
+    <path d="M946 127V357" stroke="#ffb785" stroke-width="2" stroke-dasharray="5 7"/>
+    <circle cx="666" cy="219" r="17" fill="#5ee9d2" fill-opacity=".13" stroke="#5ee9d2"/>
+    <circle cx="666" cy="219" r="5" fill="#a1ffee"/>
+    <path d="M939 219L946 212 953 219 946 226Z" fill="#ffb785"/>
+    <path d="M667 239V272H694" fill="none" stroke="#75dacc"/>
+    <path d="M946 357H970" stroke="#ffb785"/>
+    <g font-family="DejaVu Sans Mono, monospace" font-size="17" letter-spacing="1.3">
+      <text x="54" y="84" fill="#75efda">B4! / BEFORE THE BANG</text>
+      <text x="54" y="309" fill="#bbcad7">PROACTIVE THREAT DEFENSE</text>
+      <text x="703" y="279" fill="#a6f4e5">SENTINEL SIGNAL</text>
+      <text x="980" y="363" fill="#ffcbab">LAST POINT TO ACT</text>
+      <text x="1004" y="52" fill="#9ad5cb" font-size="14">POSSIBLE FUTURES</text>
+    </g>
+    <g font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="68" letter-spacing="-2">
+      <text x="50" y="180" fill="#f1f8ff">Act while</text>
+      <text x="50" y="255" fill="#f1f8ff">there’s time.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1278" height="403" rx="23" fill="none" stroke="#587284"/>
+</svg>
